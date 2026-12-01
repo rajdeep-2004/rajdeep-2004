@@ -45,6 +45,20 @@ When it doesn't know, it says so.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/rajdeep-2004/luna"><img src="assets/projects/luna.svg" alt="Luna: a pocket dojo for engineers, five-minute fights with real code" width="100%"/></a>
+
+**Problem:** practising engineering judgment is boring, so nobody does it daily.<br/>
+**Built:** predict the output, slay the buggy line, survive a production incident, duel
+friends, and climb the ranks, five minutes at a time.
+
+`Expo` `React Native` `Express` `MongoDB`<br/>
+[Code](https://github.com/rajdeep-2004/luna)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/rajdeep-2004/proctra"><img src="assets/projects/proctra.svg" alt="Proctra: timed exams on macOS, fair without being creepy" width="100%"/></a>
 
 **Problem:** exam tools either can't be trusted or treat students like suspects.<br/>
@@ -54,20 +68,6 @@ and auto-submit. No webcam video, no "suspicion score".
 
 `Next.js` `Electron` `MongoDB`<br/>
 [**Live →**](https://proctra-mu.vercel.app) · [**macOS app →**](https://github.com/rajdeep-2004/proctra/releases/latest) · [Code](https://github.com/rajdeep-2004/proctra)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/rajdeep-2004/luna"><img src="assets/projects/luna.svg" alt="Luna: a pocket dojo for engineers, five-minute fights with real code" width="100%"/></a>
-
-**Problem:** practising engineering judgment is boring, so nobody does it daily.<br/>
-**Built:** predict the output, slay the buggy line, survive a production incident, duel
-friends, and climb the ranks, five minutes at a time.
-
-`Expo` `React Native` `Express` `MongoDB`<br/>
-[Code](https://github.com/rajdeep-2004/luna)
 
 </td>
 <td width="50%" valign="top">
@@ -157,10 +157,6 @@ shown on the waveform.
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=rajdeep-2004&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&bg_color=0d0c11&title_color=f2a93b&icon_color=d9442b&text_color=efe6d8" alt="GitHub stats"/>
   <img height="170" src="https://streak-stats.demolab.com/?user=rajdeep-2004&hide_border=true&border_radius=12&background=0d0c11&ring=d9442b&fire=f2a93b&currStreakLabel=f2a93b&sideLabels=efe6d8&currStreakNum=efe6d8&sideNums=efe6d8&dates=8f8799&stroke=2a2230" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajdeep-2004&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0d0c11&title_color=f2a93b&text_color=efe6d8" alt="Most used languages"/>
 </p>
 
 <div align="center">
